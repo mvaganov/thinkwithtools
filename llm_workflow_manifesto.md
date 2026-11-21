@@ -126,6 +126,8 @@ Learning before doing will organize your mind and prepare your awareness, which 
 ## Working With Coding Agents
 Repo-native coding agents live in your terminal or editor, read your codebase directly, edit multiple files, and run commands in a loop. Used carelessly, they will hollow out your skills; used deliberately, they multiply what a single thoughtful engineer can build.
 
+Agents are basically disembodied intellects that live in a command prompt. The easiest thing for them to do is read and write in communication with you. The second easiest thing for them to do is make command-line calls, like `ls`, or some of the harness specific tools they have been granted, like reading and writing to specific sections of files.
+
 ### A Three-Stage Workflow Progression
 Do not jump straight to autonomous multi-agent delegation on systems you do not understand. Earn your way up a ladder of autonomy:
 1. **Stage 1 — Thinking Partner:** Use LLMs for design critique, Socratic explanation, rubber ducky debugging, and pre-mortems while writing and testing core code yourself. Ask for advice about specific issues that you can copy/paste, and get specific responses. This workflow is doable with free tiers of premier LLMs even in a web interface, and gives you the best control of your compute tokens. It naturally forces more cognitive engagement than the other workflows, which is required for personal creativity and understanding. Even experienced agentic developers will use this workflow for some kinds of problems.
@@ -133,10 +135,11 @@ Do not jump straight to autonomous multi-agent delegation on systems you do not 
 3. **Stage 3 — Scoped Agent Orchestrator:** Delegate bounded, well-verified tasks for parallel **subagents**, possibly in isolated **worktrees**, for clearly scoped research, iterative implementation, and adversarial review. Stay ready to discard a bad branch entirely, salvage any useful insight, and restart cleanly. This workflow produces more raw output than any human can reasonably review, so it requires tight invariants, clear specifications, and automated validation to filter results into something useful. With wise boundaries, a $20 a month plan can experiment this workflow.
 
 ### Spec-Driven Development and Context Engineering
-With coding agents, **context engineering** replaces clever prompting. Your job is to curate the smallest, sharpest set of facts, constraints, and examples that keep the agent aligned with your intent. This workflow will feel more like *gardening* than *computer programming* for older software developers:
+With coding agents, **context engineering** replaces clever prompting. Your job is to curate the smallest, sharpest set of facts, constraints, and examples that keep the agent aligned with your intent. This workflow will feel more like *gardening* than *computer programming* for older software developers, because you don't really write the code yourself, you control the local environment that guides how the code grows:
 * Write a short **spec** (inputs, outputs, edge cases, goals and non-goals, and how success will be verified) before asking an agent to implement a feature. Keep it short to keep the context window clean and focused.
 * Start a fresh session when switching tasks rather than dragging stale conversational history into new work, again to keep context windows clean and focused.
 * Treat your compiler, typechecker, linter, and test runner as part of the agent's **harness**. Augment this contained ecosystem, or ask the agent to augment it for you (see next section). Deterministic feedback loops catch far more errors than polite prompting ever will.
+* The layout of file system that the agent is working in is also implicitly communicating specifications to the agent. The agents regularly check for files in the project, and it is possible to communicate clear intent with file and folder names. Similarly, it is possible to confuse an agent with poorly named and poorly organized folder and file names.
 
 ### Extending Agents: Custom CLIs, Skills (`SKILL.md`), and MCP
 You will want agents to run repeatable workflows and talk to external tools. Three patterns dominate modern agentic setups:
@@ -199,6 +202,20 @@ Act as an objective AI analyst. Compare the current leading LLM vendors, highlig
 ```
 * **Another model may not get stuck in the same way** because of differences in **model weights**.
 * **A habit of trying new LLMs every few weeks will be regularly rewarded** because of how rapidly global industries are advancing LLM technology.
+
+### Software Development Enabled By Agents
+* **Consistent unit testing and regression testing** along with custom static analysis and linting has been historically time consuming and expensive for companies to implement. Now it is incredibly cheap (and increasingly expected by agentic developers). This is the backbone of what keeps software quality high as software expands in size.
+* **Significant refactoring** tasks can be done at comparatively little to no cost to human developers. Experienced developers will immediately recognize the value here. For less experienced developers: refactoring can fix bugs, improve performance, improve portability to other platforms, and generally expand capabilities of software, enabling new use-cases and opportunities.
+* **Advanced telemetry functionality** can help an app track how it is being used by users. This can implicitly catch client-side bugs (because the data shows where and how users stop sending data) and highlight what features of the app are most popular and useful. Building this feature is difficult to implement by hand because it requires networking (a famously difficult sphere of programming), but LLM Agents are all capable of setting up client-server applications trivially.
+* **Regular assessment and strategic planning** for software is something that big companies would do regularly in meetings. These meetings used telemetry data to track how successful software is, and plan how to make it better. With that same telemetry data and a scheduled agentic workflow, that can be done automatically.
+* **Clone well-defined functionality from a related software program** to close the gap in competitive feature set.
+* **Ask your Agent what feature would be worthwhile to implement**. Here's a few great ideas my agent just gave me:
+  * Bespoke internal tools & visualizers: "Software for Seeing Your Software"
+  * Property-based mutation tests, fuzzing, & adversarial edge-case harness (*very* robust software testing)
+  * Scientifically rigorous performance optimization loops
+  * Cross-language rewrites
+  * Often ignored polish: accessibility, internationalization, helpful error messages
+  * Treat all source code as a prototype: feel free to throw away & start over --really!
 
 ---
 
