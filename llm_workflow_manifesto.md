@@ -1,53 +1,59 @@
 # Part 1: How LLMs Change What It Means to be a Developer
 
-I'm a software development teacher of over 20 years. I've taught thousands, and brought hundreds on a journey to real software development mastery. It's become clear to me that developers fall into dangerous intellectual traps with LLMs. This guide is what I think is needed to navigate this changing world of LLMs while becoming an expert software developer.
+I'm a software development teacher of over 20 years. I've taught thousands, and brought hundreds on a journey to real software development mastery. It's become clear to me that developers fall into dangerous intellectual traps with LLMs. This guide is what I think is needed to navigate this changing world of LLMs while becoming an expert software developer (including agentic workflow tips).
 
 ## LLMs Hurt Understanding by Averting Experimentation
-Understanding in software development comes from evidence, not intention. Understanding survives tool changes, failures, and novel problems, making it the most important commodity a software developer can have. Understanding in software development comes from experimentation: start with an expectation for technology, and then test the expectation by observing actual behavior.
+Understanding survives tool changes, failures, and novel problems, making it the most important commodity a software developer can have. Understanding in software development comes from experimentation: start with an expectation for technology, and then test the expectation by observing actual behavior. To achieve understanding, intention is not enough: evidence is required.
 
-The experimentation process should be familiar to developers. Make a guess, introduce inputs, observe outputs, and compare the results to expectations. This cycle of testing builds the practiced judgment and intuition that distinguishes programmers. It creates reliable progress. Mastery of this skill is an implicit professional expectation. This is how understanding is earned.
+The experimentation process should be familiar to developers. Make a guess, introduce inputs, observe outputs, and compare the results to expectations. This cycle of testing builds the practiced judgment and intuition that distinguishes programmers. It creates reliable progress. Mastery of this skill is an implicit professional expectation for software developers. This is how understanding is earned.
 
-**LLMs, by their nature, unintentionally deemphasize experimentation. This is a mental hazard.** Little documentation about testing makes LLMs under-represent it in practice. Consistently good code from LLMs punishes user skepticism (because the code does work correctly). The medium makes a choice of convenience for you. It doesn't force understanding, so you must experiment intentionally.
+**LLMs, by their nature, unintentionally deemphasize experimentation. This is a mental hazard.** In earlier times of LLM-enhanced development, little documentation about testing as training data made LLMs under-represent it in practice, and consistently good code from LLMs punished user skepticism (because code did work correctly). Now, LLMs have internalized software testing to such a degree that it becomes comparatively invisible, and the code quality has become even higher. The medium makes a choice of convenience for you. It doesn't allow the friction that forces understanding, so you must seek it out yourself. You must experiment intentionally.
 
 ## Use LLMs Early, Before You Code
 LLMs are not just vending machines for code. The LLM should be used early, while **scope** is being defined. The tool can help you discover what you don't know (eg: ask an LLM to explain dense terms from this guide). Confusion is a **technical debt** which compounds over time with repeated sub-optimal decisions.
 
-Explain what you are trying to solve to the LLM, and ask it to help discover blind spots, weakness in expertise, or poor workflow. This could increase your abilities and improve your scope before you consider a line of code.
+As a start for any project, explain what you are trying to solve to the LLM, and ask it to help discover blind spots, weakness in expertise, or poor workflow. Ask it to reword your intention with greater clarity. This can improve your awareness, increase your abilities, and improve the scope of your project before you or the LLM even considers a line of code.
 
 ## Critique as Intelligence Augmentation
-LLMs can help you test and experiment on your own thoughts, with critiques. A **code review** prompt could at the very least point out easy to miss mistakes in your writing. And in the best case, you could get actionable advice, sourced and adapted from intelligent **training data** you never would have discovered otherwise.
+LLMs can help you test and experiment on your own thoughts, with critiques. A **code review** prompt could at the very least point out easy to miss mistakes in your writing. A **pre-mortem** could point out mistakes in your thinking. In the best case, you could get actionable advice, sourced and adapted from intelligent **training data** you never would have discovered otherwise.
 
-Remember that you can read and apply critical feedback at your own pace. You are free to disagree with any LLM suggestions. You can ignore or reframe any implied goals. You can choose how to use this tool as an engine for growth. LLMs are not real intelligence, and don't have feelings. You don't need to feel justified to answer its questions or defend yourself against its potentially incorrect assertions.
+Remember that you can read and apply critical feedback at your own pace. You are free to disagree with any LLM suggestions, and should be ready to do so. You can ignore or reframe any implied goals. You can and should choose how to use this tool as an engine for growth. LLMs are not real intelligence, and don't have feelings, so don't feel bad saying no. You don't need to answer any of its questions or justify or defend yourself against its assertions. It is just an intellectual tool, it is multiplying the power of your intellect. Ask it to untangle the chaos of your confusion, so your will can direct it with calm confidence.
 
 ## Ownership
 You must be aware that LLMs can unintentionally and confidently mislead users with **hallucination**. They optimize for plausible sounding output, not correctness in the real world. Premier LLMs can explain how their own technology necessarily causes this behavior.
 
-As an LLM user, you need to be skeptical of LLM output. Bad advice is possible. Turn a new idea into a hypothesis, and test it early. How you respond to the new knowledge is your complete responsibility. Experiment on the new knowledge to understand it.
+As an LLM user, you need to be skeptical of LLM output. Bad advice is possible, especially as your session grows longer. Turn any new idea into a hypothesis, and test it early. How you respond to the new knowledge is your complete responsibility. Experiment on the new knowledge to understand it.
 
-Once you understand, it becomes knowledge that you own. This is the basis of the **ownership** that senior software developers encourage in their teams. **Ownership** means you can explain, modify, and debug code without the LLM. Hit "**commit**", and you are known to own the code. If it breaks in **production**, "AI wrote it" is not an excuse. You are expected to want to fix it. If you can't explain it, don't commit it. Experiment until you own it.
+Once you understand what it gives you, it becomes knowledge that you own. This is the basis of the **ownership** that senior software developers encourage in their teams. **Ownership** means you can explain, modify, and debug your systems, ideally without the LLM. When you "**commit**" to the company's code base, you are known to own the code. If it breaks in **production**, "AI wrote it" is not an excuse. You are expected to want to fix it. If you can't explain it, if you have no idea how to debug it, don't commit it. You should experiment until you own it.
 
-Taking responsibility is almost the one thing a human can uniquely do in an agentic workflow. An LLM cannot be called at 3:00 AM, cannot answer to a customer's problem, and cannot carry institutional memory when architecture ages badly. Agents can generate implementation, but they cannot bear consequences. Accountability is not a leftover formality, it is the starting point of human engineering agency.
+You may ask: "Why do I need to understand it if the agent even debugs it?" The answer is nuanced, and extremely uncomfortable for experienced software developers who know how to use the modern LLM tools very well. For us, the answer is: "*Actually*, *most of the time*, you *probably* can get away with not understanding *exactly* what is in the code. *Not always*, but *usually* you *can* get away with it." This answer, despite it's abundant softening qualifiers, is deeply unsettling, especially to the most senior of us. It discounts possibly decades of hard-won technical experience. But the qualifiers are there for a reason.
 
-When an agent hands you a multi-file **diff**, "experiment until you own it" means running an **Ownership Audit** before you commit:
-* **Trace the flow** Without asking the agent to summarize it for you first. Walk from entry point to output, verify where state mutates, where validation happens. You can ask an agent to confirm your understanding; and realize that it is *your understanding*.
-* **Inspect the tests,** confirming that the tests actually check intent rather than mirroring a buggy implementation. Agents are getting better at this, so collaborate with them.
-* **Name failure modes** as proof of critical understanding (What happens under malformed input, missing state, network latency, concurrent load, ...). Doing this in writing has real engineering benefits too.
-* **Prune complexity.** Managing **technical debt** like this has always been good engineering practice. With agents, this practice pays interest even faster, and protects the principal of your understanding.
+Taking responsibility is almost the one thing a human can uniquely do in an agentic workflow. When an inevitable exception from real life is thrown, it is a human who must catch it. An LLM cannot be called at 3:00 AM, cannot answer to a customer's problem, and cannot carry institutional memory when architecture ages badly. Agents can generate implementation, they can answer questions about code, they can add features and fix bugs extremely quickly, but they cannot bear consequences. Accountability is not a leftover formality, it is the starting point of human engineering agency. And that responsibility is protected by understanding.
+
+Responsibility with understanding is **ownership**. Responsibility without understanding is liability.
+
+## Ownership Audit for Humans
+When an agent hands you a multi-file **diff**, "experiment until you own it" means you should run something like an **Ownership Audit** before you commit:
+* **Name failure modes** as proof of critical understanding (What happens under malformed input, missing state, network latency, concurrent load, ...). For low-risk systems, doing this in your head is often enough. But doing this in writing, especially as discussion with an LLM agent, has real engineering benefits.
+* **Prune complexity.** Managing **technical debt** has always been good engineering practice. With agents, this practice pays interest even faster, and critically, it protects the principal of your understanding. Use your understanding of the problem space to examine the code that is most important to get right, and push the agent to fix it, ideally with clear instructions or examples, supported by project goals.
+* **Build thoughtful invariants** that enforce your understanding. If you can explain to an agent clearly enough how to do a good job, it can formalize your intention into a deterministic test. Enough of these tests, implemented well, turn a software harness into a software factory.
+* **Inspect the tests,** confirming that the tests actually check your intent rather than mirroring a buggy implementation. Agents are getting better at this all the time, so collaborate with them.
+* **Trace the flow** for critical algorithms, without asking the agent to summarize it for you first. Walk from entry point to output, verify where state mutates, where validation happens. You can ask an agent to confirm your understanding; and realize that it is *your understanding*. You can prevent terrible consequences if you understand how they can happen.
 
 ## What LLM Agents Forget: Money, Friction, and Embodied Time
-Guides to agentic development often ignore that **serious repo-native coding agents cost money.** Entry-level subscriptions (often around \$20/month) offer generous compute, but there is no guarantee those terms will last. Market forces are colliding: **Jevons paradox** (compute gets cheaper -> agents consume more compute) and the end of the **venture-subsidized startup** era as premier AI labs go public and face pressure for real profitability.
+Guides to agentic development often ignore that **serious coding agents cost money.** Entry-level subscriptions (often around \$20/month) offer generous compute, but there is no guarantee those terms will last. Market forces are colliding: **Jevons paradox** (compute gets cheaper -> agents consume more compute) and the end of the **venture-subsidized startup** era as premier AI labs go public and face pressure for real profitability. The costs will not go away any time soon, and are worth considering.
 
-There is a real (if currently low) financial barrier to entering modern software development. **Local LLM**s do not yet solve this problem: the hardware cost and workflow friction required to run a capable local coding model (currently) dwarf the cost of a monthly subscription. Stating this plainly is not an endorsement of AI vendors; it's honesty about friction that shapes real human decisions. It has never been easier to develop software, but now the cost is more than just a computer and your will to do it over time. You also need a credit card and about $20 a month.
+There is a real (if currently low) financial barrier to entering modern software development. **Local LLM**s do not yet solve this problem: the hardware cost and workflow friction required to run a capable local coding model (currently) dwarf the cost of a monthly subscription. Also, the open-source models just aren't nearly as good, especially for difficult work. Stating this plainly is not an endorsement of closed-source AI vendors; it's honesty about friction that shapes real human decisions. It has never been easier to develop software, but now the cost is more than just a computer and your will to do it over time. You also need a credit card and about $20 a month.
 
-That common oversight of LLMs points to something deeper that lurks behind every LLM Agent workflow. LLMs are disembodied intelligence. They do not feel fatigue, they do not pay rent, and they have no lived relationship with the irreversible passage of time. Because they do not feel human **opportunity costs**, they will happily suggest workflows that burn hours of your life, or conversely, urge you to skip the exact friction that builds lasting skills that will serve you well forever into the future. Money, attention, and time are finite human constraints. Treat your subscription compute with discipline, and also treat your own time and cognitive engagement as a scarce resource.
+This common oversight made by LLMs themselves points to something deeper that lurks behind every agentic workflow. LLMs are disembodied intelligence. They do not feel fatigue, they do not pay rent, and they have no lived relationship with the irreversible passage of time. Because they do not feel human **opportunity costs**, they will happily suggest workflows that burn hours of your life, or conversely, urge you to skip the exact friction that builds lasting skills that will serve you well forever into the future. Money, attention, and time are finite human constraints. Treat your subscription compute with discipline, and also treat your own time and cognitive engagement as a scarce resource, one that can be invested.
 
 ## Summary
-LLMs can produce code without understanding; growth belongs to developers who choose to earn it. Skills you practice compound. Skills you don't practice will decay.
+LLMs can produce code without understanding; growth belongs to developers who choose to earn it. Skills you practice compound. Skills you don't practice will decay. There are skills that only you can execute.
 
 ## Next Steps
-"Part 2: Software Development Workflow with LLMs" is a list of strategies and tactics to get value out of LLMs and repo-native coding agents in your programming workflow, while augmenting your intelligence as a developer and staying disciplined with your compute and subscription budget.
+"Part 2: Software Development Workflow with LLMs" is a list of strategies and tactics to get value out of LLMs and coding agents in your programming workflow, while augmenting your intelligence as a developer and staying disciplined with your compute budget.
 
-"Part 3: Programming with LLM Gotchas and Anti-patterns" is a compendium of perverse incentives and specific warnings to help recognize LLM and agentic usage habits that can harm software development.
+"Part 3: Programming with LLM Gotchas and Anti-patterns" is a compendium of perverse incentives and specific warnings to help recognize LLM and agentic usage habits and traps that can harm software development.
 
 ---
 
@@ -66,12 +72,12 @@ and save that result into your notes.
 
 Use **Markdown** format (`*.md`) text files for your notes, the simple standard already used by LLMs. Write it in any modern text editor. Other effective electronic note-takers include: private chats with yourself, emails to self, office document processors, and Personal Knowledge Management (PKM) software.
 
-With repo-native coding agents, this habit upgrades directly into **repo-native memory**. Instead of leaving critical thinking buried in lost chat histories, keep living Markdown files inside your **repository**:
+With coding agents, this habit upgrades directly into **repo-native memory**. Instead of leaving critical thinking buried in lost chat histories, keep living Markdown files inside your **repository**:
 * **Specifications (`SPEC.md` or plan docs):** State goals, non-goals, constraints, and acceptance criteria *before* an agent touches code.
 * **Architecture Decision Records (ADRs):** Short notes recording *why* you chose an approach—and what alternatives you rejected—so neither you nor an agent accidentally undo deliberate tradeoffs weeks later.
 * **Project instructions (`AGENTS.md` / `CLAUDE.md`):** Concise, always-true repo facts (build/test commands, formatting rules, project conventions) loaded at the start of agent sessions.
 
-Repo-native Markdown does double duty: it externalizes your working memory and acts as **version-controlled** context for any agent you point at the codebase.
+Markdown does double duty: it externalizes your working memory and acts as **version-controlled** context for any agent you point at the codebase.
 
 Keep a running list of side project ideas and problems that you wish you could automate. As your software development automation skill improves, these projects will start to look more like low-hanging fruit. A time will come when defining the problem to solve is the hardest part of solving the problem.
 
@@ -125,11 +131,11 @@ Learning before doing will organize your mind and prepare your awareness, which 
 * **Use unit tests and other validation code** to test that the agent understands.
 
 ## Working With Coding Agents
-Repo-native coding agents live in your terminal or editor, read your codebase directly, edit multiple files, and run commands in a loop. Used carelessly, they will hollow out your skills; used deliberately, they multiply what a single thoughtful engineer can build.
+Coding agents live in your terminal or editor, read your codebase directly, edit multiple files, and run commands in a loop. Used carelessly, they will hollow out your skills; used deliberately, they multiply what a single thoughtful engineer can build.
 
 Agents are basically disembodied intellects that live in a command prompt. The easiest thing for them to do is read and write in communication with you. The second easiest thing for them to do is make command-line calls, like `ls`, or some of the harness specific tools they have been granted, like reading and writing to specific sections of files.
 
-### A Three-Stage Workflow Progression
+### A 3 Stage Workflow Progression
 Do not jump straight to autonomous multi-agent delegation on systems you do not understand. Earn your way up a ladder of autonomy:
 1. **Stage 1 — Thinking Partner:** Use LLMs for design critique, Socratic explanation, rubber ducky debugging, and pre-mortems while writing and testing core code yourself. Ask for advice about specific issues that you can copy/paste, and get specific responses. This workflow is doable with free tiers of premier LLMs even in a web interface, and gives you the best control of your compute tokens. It naturally forces more cognitive engagement than the other workflows, which is required for personal creativity and understanding. Even experienced agentic developers will use this workflow for some kinds of problems.
 2. **Stage 2 — Repo-Aware Collaborator:** Work inside a coding agent **harness** on well-scoped changes. Most of your work will feel like writing specifications and **invariant** rules, checking if the agent is following your intent, and pushing it forward, to "do stuff". The agent reads the repo and proposes changes, sometimes using **skills** or project specific command-line tools. You should run the Ownership Audit on every commit. This workflow can produce code many-orders-of-magnitude faster than the stage 1 workflow, and also uses more compute tokens. A $20 a month subscription is required to really support this style of development.
@@ -140,7 +146,7 @@ With coding agents, **context engineering** replaces clever prompting. Your job 
 * Write a *short* **spec** (inputs, outputs, edge cases, goals and non-goals, and how success will be verified) before asking an agent to implement a feature. Keep it short to keep the context window clean and focused.
 * Start a fresh session when switching tasks rather than dragging stale conversational history into new work, again to keep context windows clean and focused.
 * Treat your compiler, typechecker, linter, test runner, and *custom tools created for your project* as part of the agent's **harness**. Augment this contained ecosystem, or ask the agent to augment it for you (see next section). Deterministic feedback loops made of command-line accessible tests will catch far more errors than polite prompting ever will. A single test command can conveniently combine multiple tests, and be outfitted with extra arguments to test deeper corner cases or specialized circumstances.
-* The layout of the file system that an agent is working in also implicitly communicates specifications. Agents regularly check for files in the project, especially before a commit, and it is possible to communicate clear intent with file and folder names. Similarly, it is possible to confuse an agent with poorly named and poorly organized folder and file names. An effective and performance-efficient way to communicate intent is to create a verbosely-named file if some state is recognized by a common test script, like `you_must_take_X_action.txt` (with content detailing what is wrong and why the file was created).
+* The layout of the file system that an agent is working in also implicitly communicates specifications. Agents regularly check for files in the project, especially before a commit, and it is possible to communicate clear intent with file and folder names. Similarly, it is possible to confuse an agent with poorly named and poorly organized folder and file names. An effective and performance-efficient way to communicate intent is to create a verbosely-named file if some state is recognized by a common test script, like `you_must_take_X_action.txt` (with content detailing what is wrong and why the file was created). Be sure to tell agent's they are not allowed to commit these kinds of files in your `AGENTS.md`/`CLAUD.md`. I like starting these filenames with a closing squarebracket `]` and creating a `pre-commit` rule to fail if one is present.
 
 ### Extending Agents: Custom CLIs, Skills (`SKILL.md`), and MCP
 You will want agents to run repeatable workflows and talk to external tools. Three patterns dominate modern agentic setups:
@@ -168,7 +174,7 @@ I want to use an agent to do {{task_on_my_local_computer}}. Propose a safe plan 
 You can save hours of personal time this way while practicing delegation and verification in a low-stakes environment.
 
 ## Debugging With LLMs
-* **Refactor code to use as few dependencies as possible** before giving it to an LLM as example code or context. This is a generally helpful debugging technique called "**minimal reproducible example**". Extra dependencies/files can distract/confuse the model. Even when a repo-native agent can read your entire project, isolating a minimal reproduction dramatically reduces search noise and token waste. Doing something like this is a best-practice for subagents doing coding tasks.
+* **Refactor code to use as few dependencies as possible** before giving it to an LLM as example code or context. This is a generally helpful debugging technique called "**minimal reproducible example**". Extra dependencies/files can distract/confuse the model. Even when a coding agent can read your entire project, isolating a minimal reproduction dramatically reduces search noise and token waste. Doing something like this is a best-practice for subagents doing coding tasks.
 * **Testing code does not mean "it ran once without crashing"**. Deliberately try to falsify expectations, and the expectations of the LLM, especially if there are real consequences if your software misbehaves. Finding and solving bugs is a form of experimentation, which is an excellent way to develop understanding. If you want the agent to come up with good tests, temporarily increase the thinking effort. A good test is always more complex than the solution it is testing.
 * **More compile-time feedback means better context**. Using **strongly typed languages** and **linters** is better for debugging with LLMs and gives coding agents fast, deterministic guardrails they can loop against automatically. It is worth researching open-source linters for the tech stack your project is using early in the development phase.
 
@@ -180,6 +186,7 @@ You can save hours of personal time this way while practicing delegation and ver
 Act as a malicious QA engineer. What inputs or failures would break this logic that current tests don't cover?
 ```
 (Be careful about focusing on security before the software's design is nearly complete. Security concerns can derail a project by adding lots of friction to the development process.)
+* **LLMs can create custom workflows** for themselves and other agents. These workflows can easily reduce context window burdens by automatically structuring tasks into batches, and doing immediate deterministic validation on responses. This works especially well when having a big model orchestrate smaller models for parallel processing.
 
 ## High Leverage Prompts
 * **Ask the LLM to help you understand what code does**. You can always ask `What does this file do?`, and also consider asking `Trace the lifecycle of user data, where does validation happen?` A prompt like this can mitigate hours of manual text searches and focus your experimentation.
@@ -194,6 +201,12 @@ Guide me through setting up a local LLM on my computer, so that I can do code re
 * **Pre-mortem theory crafting** can inform and improve software design.
 ```
 Where does this design assume latency or user input will stay benign, and in a small range? What circumstances could break those assumptions? How could the software be changed to mitigate these failure cases?
+```
+* **For agentic development, the agent can guide you towards an improved workflow**. I include something like this in my `CLAUDE.md` / `AGENTS.md`:
+```
+When finishing a task, end with **Workflow note:** one or two sentences naming something concrete that cost time or caused a wrong turn
+(an ambiguous request, a misleading doc, a missing check, a confusing file or folder name) and the specific change that would prevent it.
+Be direct; skip the note when there is nothing real to say. Propose larger changes (restructuring, new checks, process) as a short plan.
 ```
 
 ### Try Different LLMs
@@ -227,7 +240,7 @@ This space moves fast. Look for the latest insights, or have your agent look for
 # Part 3: Programming with LLM Gotchas and Anti-patterns
 
 ## Elevating AI Slop
-**AI slop** is sloppy content created by generative AI. **Slop code** may be functional, but probably not robust or maintainable. A developer elevates LLM output by identifying value in generated code, extracting it, and composing intentional software with it. This is not something a developer must do by hand, LLM agents are excellent at doing what they are told, even instructions to integrate software. The capability to do this is rooted in understanding of the problem space, and understanding the generated code. Failure to understand the problem space or the software, and subsequent failure to act on that understanding, leaves it sloppy.
+**AI slop** is sloppy content created by generative AI. **Slop code** may be functional, but probably not robust or maintainable. A developer elevates LLM output by identifying value in generated code, extracting it, and composing intentional software with it. This is not something a developer must do by hand, LLM agents are excellent at doing what they are told, even instructions to cannibalize and integrate parts of other software. But they need to be told to do it. The capability of knowing what is important software and what isn't is rooted in understanding of the problem space, and understanding the generated code.
 
 ## Outsourcing Understanding
 * **Don't assume LLM generated code is production ready**, certainly not in the first pass. LLMs often prioritize functionality over security and maintainability. Review it like any other code. You can improve it directly yourself, or improve the harness that made it, with better tests and custom tools.
@@ -273,6 +286,12 @@ Many harnesses support using a different agent or different sessions in the same
 * **Assume Conversations are Logged**. Data from your chats can be easily recovered, and be privately sold or publicly released. Be cautious about sharing sensitive data with any service on the internet. Verify whether your organization uses enterprise **zero-data-retention** agreements before exposing proprietary code or customer data.
 * **Understand IP, Licensing, and Supply-Chain Risks.** Do not ship unmodified AI output blindly. This isn't because small edits magically grant "Fair Use," but because intellectual property law around AI-generated works remains unsettled (unedited AI output may not be copyrightable at all), generated code can inadvertently reproduce restrictive open-source licenses, and models can hallucinate non-existent package names exploited by attackers (**slopsquatting**). Verify every dependency, respect your employer's AI policy, and make the architecture genuinely your own.
 * **Practice Token and Subscription Discipline.** Compute is subsidized today, not free forever. Match the tool to the task: let deterministic local tools (your compiler, linter, test runner, and custom CLIs) answer syntax and validation questions instead of burning frontier reasoning tokens on trivia, and keep context tight so your workflow stays affordable and fast even if pricing shifts.
+
+## The Dark Factory
+Part 2 of this series described the 3 stages of agentic software development. There is a 4th stage, and it is very difficult to achieve without triggering many of the agentic failure modes described here:
+
+4. **Stage 4 - Software Factory:** Like stage 3, but the delegated orchestration is initiated autonomously, and work is done in a cloud rather than a single machine that can act as a bottleneck. Many agents are spawned, prompted by project-management skills run by orchestrating agents. Tight invariants and testing harnesses designed around a specification disallow software that is anything other than what was asked for. This is the holy-grail of agentic software development: software developed without much (if any) human intervention. Without experienced and thoughtful implementation, the compute cost of this system can quickly spiral out of control, bankrupting the user making the effort. The ideal software factory is called a **dark factory**, where no human needs to see anything going on, "so you can just turn the lights off". The reality is that humans need to be kept in the loop to make difficult judgements, even beyond the specification. A software factory that does not encourage inspection and evaluation by humans risks descending into **AI Slop**, unaligned **agentic drift**, or worse **emergent malware** (like the infamous Hugging Face incident).
+
 
 ## Summary
 I agree with Pablo Picasso, who said "Bad artists copy, great artists steal". I would clarify: Experiment until you own it.
