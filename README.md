@@ -11,8 +11,9 @@ Use LLMs as your thinking partner--sharpening your mind, not offloading it.
 | Document | Intended Audience | What It Covers |
 | :--- | :--- | :--- |
 | [`curriculum.md`](curriculum.md) | **Educators teaching middle- and high-school students (ages 13–18)** | A project-based web development & AI literacy course. Students build HTML/CSS/JS pages by hand first, then learn to critique, direct, and verify AI output while exploring persuasion, data privacy, and the hidden costs of technology. |
-| [`llm_workflow_manifesto.md`](llm_workflow_manifesto.md) | **Young programmers & traditionally trained CS learners** | A three-part guide to becoming an expert software developer in the era of LLMs and coding agents: (1) mental models, ownership, and embodied costs; (2) repo-native & agentic workflows; (3) common traps, anti-patterns, and industry realities. |
-| [`programmer_workflow.md`](programmer_workflow.md) | *Historical reference* | Earlier draft superseded by `llm_workflow_manifesto.md`. |
+| [`llm_agent_workflow.md`](llm_agent_workflow.md) | **Young programmers & traditionally trained CS learners** | A four-part guide to becoming an expert software developer in the era of LLMs and coding agents: (1) mental models, ownership, and human constraints; (2) thinking and prompting with LLMs; (3) agentic engineering and harness design; (4) failure modes, industry realities, and the dark factory |
+| [`programmer_workflow.md`](programmer_workflow.md) | *Historical reference* | Earlier draft superseded by `llm_agent_workflow.md`. |
+| [`llm_workflow_manifesto.md`](llm_workflow_manifesto.md) | *Historical reference* | Earlier draft superseded by `llm_agent_workflow.md`. |
 
 ## Guiding Principles
 
