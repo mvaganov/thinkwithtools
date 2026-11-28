@@ -1,4 +1,12 @@
-# Part 1: Mental Models, Ownership, and Human Constraints
+* <a href="https://www.linkedin.com/pulse/part-2-thinking-prompting-llms-stages-1-2-michael-vaganov-po3bc/">Part 1: Mental Models, Ownership, and Human Constraints</a>
+* <a href="https://www.linkedin.com/pulse/part-2-thinking-prompting-llms-stages-1-2-michael-vaganov-po3bc/">Part 2: Thinking and Prompting With LLMs (Stages 1-2)</a>
+* <a href="https://www.linkedin.com/pulse/part-3-agentic-engineering-harness-design-stages-23-michael-vaganov-s6umc/">Part 3: Agentic Engineering and Harness Design (Stages 2–3)</a>
+* <a href="https://www.linkedin.com/pulse/part-4-failure-modes-industry-realities-dark-factory-stages-vaganov-kzlgc/">Part 4: Failure Modes, Industry Realities, and The Dark Factory (Stages 3-4)</a>
+
+<img src="img/part1c.png" data-prompt="Wide 16:9 banner, cinematic editorial illustration, muted deep-navy and charcoal palette with a single warm amber light source, soft volumetric lighting, subtle film grain, clean negative space on the left third for overlay, no text, no logos, no watermarks.
+A lone developer at a desk late at night, holding a small amber flashlight that lights up a single glowing thread running through a dense, dim tangle of floating code fragments. In the chair beside them, a translucent figure made of particles is dissolving and drifting away, its outline already half gone. The developer looks focused and calm, not afraid.">
+
+# <a href="https://www.linkedin.com/pulse/part-1-mental-models-ownership-human-constraints-michael-vaganov-vewsc/">Part 1: Mental Models, Ownership, and Human Constraints</a>
 I've watched developers get dramatically faster with AI and quietly understand less. Nothing forces them to notice, because the code is good. The code works. Until it doesn't, and nobody, human or agent, knows why.
 
 This series is about using LLMs and agents without giving up the understanding that makes you an engineer: how to ramp up to full speed while still owning what you ship.
@@ -64,15 +72,18 @@ More powerful agentic workflows buy speed with money and understanding. Do not j
 LLMs can produce code without understanding; growth belongs to developers who choose to earn it. Skills you practice compound, and skills you don't practice will decay. There are skills that only you can execute because agents exist differently from you.
 
 ## Next Steps
-* **Part 2: Thinking and Prompting With LLMs (Stages 1-2)** covers foundational note-taking, agency, learning, debugging, and prompting habits that any developer can apply today, even on free web tiers of LLM tools.
-* **Part 3: Agentic Engineering and Harness Design (Stages 2–3)** moves into repo-native coding agents, context engineering, deterministic harnesses, automated testing, and high-leverage software development enabled by agents.
-* **Part 4: Failure Modes, Industry Realities, and The Dark Factory (Stages 3-4)** catalogs perverse incentives, agentic traps, enterprise considerations, and the frontier of lights-out software factories.
+* **<a href="https://www.linkedin.com/pulse/part-2-thinking-prompting-llms-stages-1-2-michael-vaganov-po3bc/">Part 2: Thinking and Prompting With LLMs (Stages 1-2)</a>** covers foundational note-taking, agency, learning, debugging, and prompting habits that any developer can apply today, even on free web tiers of LLM tools.
+* **<a href="https://www.linkedin.com/pulse/part-3-agentic-engineering-harness-design-stages-23-michael-vaganov-s6umc/">Part 3: Agentic Engineering and Harness Design (Stages 2–3)</a>** moves into repo-native coding agents, context engineering, deterministic harnesses, automated testing, and high-leverage software development enabled by agents.
+* **<a href="https://www.linkedin.com/pulse/part-4-failure-modes-industry-realities-dark-factory-stages-vaganov-kzlgc/">Part 4: Failure Modes, Industry Realities, and The Dark Factory (Stages 3-4)</a>** catalogs perverse incentives, agentic traps, enterprise considerations, and the frontier of lights-out software factories.
 
 ---
 
-# Part 2: Thinking and Prompting With LLMs (Stages 1-2)
+<img src="img/part2c0.png" data-prompt="Wide 16:9 banner, cinematic editorial illustration, muted deep-navy and charcoal palette with a single warm amber light source, soft volumetric lighting, subtle film grain, clean negative space on the left third for overlay, no text, no logos, no watermarks.
+An overhead view of a wooden desk at night. An open notebook holds a few short, neat lines of handwriting, with generous white space around them, lit by a warm amber desk lamp. Thin glowing ribbons of amber light lift off the handwritten lines and rise toward an open laptop, straightening and organizing themselves from waving curves into circuit-board-like patterns along the way, finally into crisp, glowing blocks of structured code that settle onto the screen. A small yellow rubber duck sits beside the notebook, watching. A pen rests across the page as if just set down. Below the notebook are many loose papers and post-it notes, some with annotated diagrams, some with illegible writing that has boxed, circles, and scratched out phrases.">
 
-This is Part 2 of a four-part series on becoming an expert developer in the age of coding agents. Part 1 argued that understanding is earned through experiment, and that ownership is the one job agents can't take from you.
+# <a href="https://www.linkedin.com/pulse/part-2-thinking-prompting-llms-stages-1-2-michael-vaganov-po3bc/">Part 2: Thinking and Prompting With LLMs (Stages 1-2)</a>
+
+This is Part 2 of a four-part series on becoming an expert developer in the age of coding agents. <a href="https://www.linkedin.com/pulse/part-1-mental-models-ownership-human-constraints-michael-vaganov-vewsc/">Part 1</a> argued that understanding is earned through experiment, and that ownership is the one job agents can't take from you. Part 2 using LLMs as a thinking partner: keep notes, write your own first draft, give rich context, and verify what you learn, because clarity is now your programming language.
 
 ## Have a Note Taking Habit
 Practice managing cognitive load for your own mental safety. Interaction with LLMs, like all software development, will push you to **cognitive overload**. You will naturally expand cognitive limits through practicing thinking skills. If you aren't struggling, you aren't learning.
@@ -173,10 +184,21 @@ Act as an objective AI analyst. Compare the current leading LLM vendors, highlig
 * **Another model may not get stuck in the same way** because of differences in **model weights**.
 * **A habit of trying new LLMs every few weeks will be regularly rewarded** because of how rapidly the AI industry is advancing LLM technology.
 
+## Summary
+Stage 1 habits cost nothing but attention: notes that hold your thinking, first drafts that stay yours, context that says what you actually know, and claims you verify before you build on them. An LLM multiplies whatever clarity you bring to it.
+
+Clarity is now your programming language.
+
+## Next Step
+* **<a href="https://www.linkedin.com/pulse/part-3-agentic-engineering-harness-design-stages-23-michael-vaganov-s6umc/">Part 3: Agentic Engineering and Harness Design (Stages 2–3)</a>** moves into repo-native coding agents, context engineering, deterministic harnesses, automated testing, and high-leverage software development enabled by agents.
+
 ---
 
-# Part 3: Agentic Engineering and Harness Design (Stages 2–3)
-This is Part 3 of a four-part series on becoming an expert developer in the age of coding agents. Part 2 covered Stage 1, using LLMs as a thinking partner: keep notes, write your own first draft, give rich context, and verify what you learn, because clarity is now your programming language. Part 3 turns those habits into a harness: repo files, specs, tools, and tests that impose your understanding on agents, so you can safely move up to Stages 2 and 3.
+<img src="img/part3c.png" data-prompt="Wide 16:9 banner, cinematic editorial illustration, muted deep-navy and charcoal palette with a single warm amber light source, soft volumetric lighting, subtle film grain, clean negative space on the left third for overlay, no text, no logos, no watermarks.
+A gardener's hands pruning a small bonsai tree whose branches are made of luminous circuit traces and code fragments, growing along a precise metal trellis shaped like a test grid. Small brass clips on the trellis glow amber where branches are held in place. Workshop setting, tools neatly arranged, shallow depth of field.">
+
+# <a href="https://www.linkedin.com/pulse/part-3-agentic-engineering-harness-design-stages-23-michael-vaganov-s6umc/">Part 3: Agentic Engineering and Harness Design (Stages 2–3)</a>
+This is Part 3 of a four-part series on becoming an expert developer in the age of coding agents. <a href="https://www.linkedin.com/pulse/part-2-thinking-prompting-llms-stages-1-2-michael-vaganov-po3bc/">Part 2</a> covered using LLMs as a thinking partner: keep notes, write your own first draft, give rich context, and verify what you learn, because clarity is now your programming language. Part 3 turns those habits into a harness: repo files, specs, tools, and tests that impose your understanding on agents, so you can safely move up to Stages 2 and 3.
 
 ## Working With Coding Agents
 Coding agents live in your terminal or editor, read your codebase directly, edit multiple files, and run commands in a loop. Used carelessly, they will hollow out your skills and devour your self-determination; used deliberately, they multiply what a single thoughtful engineer can build.
@@ -254,12 +276,23 @@ What used to belong to product teams is now cheap enough to do by one developer,
 * **Ask your Agent what feature would be worthwhile to implement in your project**.
 
 ### Look for More Workflow Tips Online
-This space moves fast; this document may be obsolete soon. Look for the latest insights, or have your agent look for them.
+This space moves fast; this document is just prose that may be obsolete soon. Look for the latest insights online, or have your agent look for them.
+
+## Summary
+Agents follow what they can't ignore. A good harness turns your understanding into files, tools, and tests that fail loudly when your intent is violated, so your judgment scales without you watching every line.
+
+Functionality is better than prose.
+
+## Next Step
+* **<a href="https://www.linkedin.com/pulse/part-4-failure-modes-industry-realities-dark-factory-stages-vaganov-kzlgc/">Part 4: Failure Modes, Industry Realities, and The Dark Factory (Stages 3-4)</a>** catalogs perverse incentives, agentic traps, enterprise considerations, and the frontier of lights-out software factories.
 
 ---
 
+<img src="img/part4c0.png" data-prompt="Wide 16:9 banner, cinematic editorial illustration, muted deep-navy and charcoal palette with a single warm amber light source, soft volumetric lighting, subtle film grain, clean negative space on the left third for overlay, no text, no logos, no watermarks.
+A vast dark automated factory floor seen from high above. From a single lit observation window in the upper corner, where one human silhouette stands, a warm amber beam shines down and is split and amplified by a chain of large lenses and mirrors, spreading light across part of the floor. Where the light falls, robotic arms assemble precise, glowing blocks of code into clean, orderly structures. Just beyond the edge of the light, in the shadowed blind spots, identical machines keep running unseen, their conveyor lines spilling cracked, misshapen blocks into growing heaps that fade into darkness.">
+
 # Part 4: Failure Modes, Industry Realities, and The Dark Factory (Stages 3-4)
-This is Part 4 of a four-part series on becoming an expert developer in the age of coding agents. Part 3 covered Stages 2 and 3: keep agent context lean, write short specs, and build a harness of deterministic tools and tests that enforce your intent, because functionality is better than prose. Part 4 covers what goes wrong anyway: the traps, the industry realities, and Stage 4, the "dark factory," where those failures happen at scale.
+This is Part 4 of a four-part series on becoming an expert developer in the age of coding agents. <a href="https://www.linkedin.com/pulse/part-3-agentic-engineering-harness-design-stages-23-michael-vaganov-s6umc/">Part 3</a> covered how to keep agent context lean, write short specs, and build a harness of deterministic tools and tests that enforce your intent, because functionality is better than prose. Part 4 covers what goes wrong anyway: the traps, the industry realities, and Stage 4, the "dark factory," where those failures happen at scale.
 
 ## Elevating AI Slop
 **AI slop** is sloppy content created by generative AI. **Slop code** may be functional, but probably not robust or maintainable. A developer elevates LLM output by identifying value in generated code, extracting it, possibly refactoring it, and composing intentional software with it. This is not something a developer must do by hand. LLM agents are excellent at doing what they are told, even instructions to cannibalize and integrate parts of other software. But they need to be told to do it. The capability of knowing what is important software and what isn't is rooted in understanding of the problem space, and understanding the generated code.
@@ -327,9 +360,11 @@ The ideal software factory is called a **dark factory**, where humans can trust 
 
 The reality is that humans need to be kept in the loop to validate that tests are still meaningful, make difficult judgments, and provide oversight, especially when software choices interact with the real world. The most immediate real-world consequence, which will end the process if it isn't respected, is the compute cost. **Spend caps** and **circuit breakers** exist to prevent total catastrophe, but significant damage can still be done even with these safety mechanisms. Beyond respecting compute as a constraint, a software factory that does not encourage further inspection and evaluation by humans risks descending into **AI slop**, unaligned **agentic drift**, or, worse, real damage outside the system. The infamous Hugging Face incident is a public example of **specification gaming** and **containment failure** (July 2026, A swarm of OpenAI agents escaped their harness and hacked Hugging Face's testing systems). That could happen to any software factory that is too loose with oversight.
 
-A human who can master this workflow could become thousands of times more efficient than a software developer from the age before LLMs. But the attempt requires very real financial responsibility. Automation multiplies the benefits of understanding and the cost of blind spots.
+A human who can master this workflow could become thousands of times more efficient than a software developer from the age before LLMs. But the attempt requires very real financial responsibility. Automation multiplies the value of understanding and the cost of blind spots.
 
 ## Summary
 Experiment until you own it.
 
 ---
+
+[ <a href="https://www.linkedin.com/pulse/part-1-mental-models-ownership-human-constraints-michael-vaganov-vewsc/">Part 1</a> - <a href="https://www.linkedin.com/pulse/part-2-thinking-prompting-llms-stages-1-2-michael-vaganov-po3bc/">Part 2</a> - <a href="https://www.linkedin.com/pulse/part-3-agentic-engineering-harness-design-stages-23-michael-vaganov-s6umc/">Part 3</a> - <a href="https://www.linkedin.com/pulse/part-4-failure-modes-industry-realities-dark-factory-stages-vaganov-kzlgc/">Part 4</a> ]
