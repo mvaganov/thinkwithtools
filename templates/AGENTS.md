@@ -21,7 +21,7 @@ Run these deterministic checks before declaring any task done:
 3. **Prefer functionality over prose:** When enforcing a recurring rule, prefer a compiler check, linter rule, test, or `--help` CLI script over adding another paragraph to this file.
 4. **External systems & destructive actions:** Pause for explicit human confirmation before running destructive commands, modifying production/live state, adding new third-party dependencies, or touching payment/auth/hardware/network boundaries listed in `ARCHITECTURE.md`.
 5. **Respect `// TODO` and `// FIXME` markers:** Treat human-authored inline `// TODO` / `// FIXME` comments in targeted files as high-priority spatial instructions.
-6. **Blocker sentinel files:** Never commit files matching `_BLOCKER_*.txt` (enforced by pre-commit hook). If a validation tool creates one, read it, resolve the underlying cause, and let the tool clear it.
+6. **Blocker sentinel files:** Never commit files matching `_BLOCKER_*.txt` (enforced by pre-commit hook), and never commit with `--no-verify`. If a validation tool creates a blocker, read it, resolve the underlying cause, and let the tool clear it. If the blocker doesn't clear, suggest a reason why to the user.
 
 ## Testing & Anti-Test-Gaming Rules
 * **Verify intent, not just green CI:** Never weaken assertions, swallow exceptions, add overly broad mocks, loosen types (e.g., `any`), or silently edit existing test expectations just to make a failing suite pass.
