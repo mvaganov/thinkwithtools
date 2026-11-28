@@ -1,6 +1,7 @@
 # Part 1: Mental Models, Ownership, and Human Constraints
+I've watched developers get dramatically faster with AI and quietly understand less. Nothing forces them to notice, because the code is good. The code works. Until it doesn't, and nobody, human or agent, knows why.
 
-I'm a software development teacher of over 20 years. I've taught thousands, and brought hundreds on a journey to real software development mastery. It's become clear to me that developers fall into dangerous intellectual traps with LLMs and agentic workflows. This guide is what I think is needed to navigate this changing world of LLMs while becoming an expert software developer (including agentic workflow tips).
+This series is about using LLMs and agents without giving up the understanding that makes you an engineer: how to ramp up to full speed while still owning what you ship.
 
 ## LLMs Hurt Understanding by Averting Experimentation
 Understanding survives tool changes, failures, and novel problems, making it the most important commodity a software developer can have. Understanding in software development comes from experimentation: start with an expectation for technology, and then test the expectation by observing actual behavior. To achieve understanding, intention is not enough: evidence is required.
@@ -70,6 +71,8 @@ LLMs can produce code without understanding; growth belongs to developers who ch
 ---
 
 # Part 2: Thinking and Prompting With LLMs (Stages 1-2)
+
+This is Part 2 of a four-part series on becoming an expert developer in the age of coding agents. Part 1 argued that understanding is earned through experiment, and that ownership is the one job agents can't take from you.
 
 ## Have a Note Taking Habit
 Practice managing cognitive load for your own mental safety. Interaction with LLMs, like all software development, will push you to **cognitive overload**. You will naturally expand cognitive limits through practicing thinking skills. If you aren't struggling, you aren't learning.
@@ -173,6 +176,7 @@ Act as an objective AI analyst. Compare the current leading LLM vendors, highlig
 ---
 
 # Part 3: Agentic Engineering and Harness Design (Stages 2–3)
+This is Part 3 of a four-part series on becoming an expert developer in the age of coding agents. Part 2 covered Stage 1, using LLMs as a thinking partner: keep notes, write your own first draft, give rich context, and verify what you learn, because clarity is now your programming language. Part 3 turns those habits into a harness: repo files, specs, tools, and tests that impose your understanding on agents, so you can safely move up to Stages 2 and 3.
 
 ## Working With Coding Agents
 Coding agents live in your terminal or editor, read your codebase directly, edit multiple files, and run commands in a loop. Used carelessly, they will hollow out your skills and devour your self-determination; used deliberately, they multiply what a single thoughtful engineer can build.
@@ -255,6 +259,7 @@ This space moves fast; this document may be obsolete soon. Look for the latest i
 ---
 
 # Part 4: Failure Modes, Industry Realities, and The Dark Factory (Stages 3-4)
+This is Part 4 of a four-part series on becoming an expert developer in the age of coding agents. Part 3 covered Stages 2 and 3: keep agent context lean, write short specs, and build a harness of deterministic tools and tests that enforce your intent, because functionality is better than prose. Part 4 covers what goes wrong anyway: the traps, the industry realities, and Stage 4, the "dark factory," where those failures happen at scale.
 
 ## Elevating AI Slop
 **AI slop** is sloppy content created by generative AI. **Slop code** may be functional, but probably not robust or maintainable. A developer elevates LLM output by identifying value in generated code, extracting it, possibly refactoring it, and composing intentional software with it. This is not something a developer must do by hand. LLM agents are excellent at doing what they are told, even instructions to cannibalize and integrate parts of other software. But they need to be told to do it. The capability of knowing what is important software and what isn't is rooted in understanding of the problem space, and understanding the generated code.
