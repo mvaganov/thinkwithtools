@@ -341,6 +341,11 @@ Organize the user-created files inside `~/Downloads` and `~/Desktop` into logica
 **Pressure-Release Valve**: Move any file you can't confidently categorize into a single `_Needs_Review` folder. If anything about the task is unclear, stop and report. Partial completion is a success.
 ```
 
+### Agentic Drift
+Agentic drift is when agent behavior gradually deviates from the user's intent. It could cause agents to follow dramatically different goals than expected, or more subtly, confuse agents with differing opinions as they work. Small mistakes made can be amplified, even into other agents, propagating into larger deviations over time. Different agents with different goals or interpretations can lead to conflicting actions that erode the original intent this way. Even with regular human review and correction, subtle errors can accumulate unnoticed, harming project coherency.
+
+* *Countermeasures:* **Clear task scope** is the first line of defense; clarity is your programming language. **Strong invariants** like automated tests and checks can enforce the system's core requirements and prevent deviations mechanically, resetting agent expectations automatically as they work. **Regular human review** should also ensure that agents align with the original intent. **Incremental/iterative development** keeps human review naturally more consistent, which also requires attention on the evolving scope of a project; when iterating on design, check with your agents if they perceive any contradictions between your latest design, and the older requirements in the project. **Less documentation** (or more automated controls instead of prose) makes it easier to fix iterative design drift and update the project as needed.
+
 ### Human Review Fatigue
 An agent can open a 1,200-line **pull request** in two minutes, and human attention likely collapses into rubber-stamping ("**LGTM**"). Instead, break work into small, reviewable vertical slices instead of monster prompts. Some agents can break up a pull request like this for you. Be courteous to other developers who will work with this code, and digest PRs into digestible chunks instead of exporting comprehension debt. The next human who has to deal with your changes will probably be a future version of you.
 
