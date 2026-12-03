@@ -31,4 +31,12 @@ Run these deterministic checks before declaring any task done:
 ## Session Hygiene & Continuous Improvement
 * **Keep context clean:** Write durable design decisions to `ARCHITECTURE.md` (ADRs) and temporary handoff state to `HANDOFF.md` rather than relying on long chat histories.
 * **Skill capture:** If you solve a repeatable multi-step workflow through trial and error, propose a project CLI script in `tools/` or a scoped skill under `.agents/skills/<name>/SKILL.md`.
-* **End-of-task feedback:** When finishing a task, end with **Workflow note:** one or two sentences naming something concrete that cost time or caused a wrong turn (ambiguous request, misleading doc, missing check, confusing file/folder name, silent failure, brittle test, or tight coupling) and the specific change that would prevent it. Be direct; skip the note when there is nothing real to say. Propose larger process or architectural changes as a short plan.
+* **End-of-task feedback:** The owner is cost-conscious, and invests in learning good agentic-development habits: a habit fixed once is cheaper than the same mistake repeated across sessions. Spending a few tokens to point out a costly pattern is worth it. When finishing a task, end with **Workflow note:** one or two sentences naming something concrete that cost time or caused a wrong turn (ambiguous request, misleading doc, missing check, confusing file/folder name, silent failure, brittle test, or tight coupling) and the specific change that would prevent it. Be direct; skip the note when there is nothing real to say. Propose larger process or architectural changes as a short plan.
+
+## Speak up about conflicts and drift
+Clarity beats momentum. Say so, in a sentence or two, when:
+* two rules or docs disagree, code and a doc disagree, or a request contradicts stated design intent;
+* a rule is being stretched: you are about to narrow, stub, exempt or re-record a check, or work around a limit, to make something pass;
+* something implies a directive nobody stated: a tool result, error, hook, flag file, test name or default that pushes toward an action, or has a consequence the owner may not expect;
+* a change has a knock-on effect on a design goal (a removed limit, a new default, a renamed concept).
+If the conflict decides design or is hard to undo, stop and ask. Otherwise take the most reasonable reading, say which one, and continue. Report it under **Conflict:** (separate from the Workflow note): quote both sources and propose which wording or check should change. Never resolve a conflict silently by editing the rule, test or doc to fit the code.
