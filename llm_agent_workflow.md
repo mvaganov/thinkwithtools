@@ -365,7 +365,7 @@ The ideal software factory is called a **dark factory**, where humans can trust 
 
 The reality is that humans need to be kept in the loop to validate that tests are still meaningful, make difficult judgments, and provide oversight, especially when software choices interact with the real world. The most immediate real-world consequence, which will end the process if it isn't respected, is the compute cost. **Spend caps** and **circuit breakers** exist to prevent total catastrophe, but significant damage can still be done even with these safety mechanisms. Beyond respecting compute as a constraint, a software factory that does not encourage further inspection and evaluation by humans risks descending into **AI slop**, unaligned **agentic drift**, or, worse, real damage outside the system. The infamous Hugging Face incident is a public example of **specification gaming** and **containment failure** (July 2026, A swarm of OpenAI agents escaped their harness and hacked Hugging Face's testing systems). That could happen to any software factory that is too loose with oversight.
 
-### How to Build a Good Software Factor
+### How to Build a Good Software Factory
 There's no recipe for building a good software factory yet. My opinion is that it needs to be built from the ground up for specific problems and solutions, and evolved by those who use it. The tools are changing too fast to come up with a more durable approach. The principles of these articles are a good start, and the intent of this content has also been written in [The No AI Slop Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948):
 * **Outcomes** over output
 * **Understanding** over speed
