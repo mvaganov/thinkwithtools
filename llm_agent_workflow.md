@@ -363,12 +363,37 @@ Part 1 of this series described the first 3 stages of agentic software developme
 
 4. **Stage 4 - The Autonomous Software Factory:** This is the holy-grail of agentic software development: software developed without much (if any) human intervention. Very importantly, without experienced and thoughtful implementation, the compute cost of this system can quickly spiral out of control, bankrupting the user making the effort. It is like agentic orchestration from stage 3, but the delegated orchestration is initiated autonomously, and work is done in a cloud rather than a single machine that can act as a bottleneck. Many agents are spawned, possibly in clusters or swarms, prompted by project-management skills run by orchestrating foreman agents. Tight invariants and testing harnesses designed around a specification should disallow software that is anything other than what was asked for. The system monitors itself heavily, and improves itself regularly based on recognized workflow results.
 
-The ideal software factory is called a **dark factory**, where humans can trust operation so much that they don't need to see anything going on, "so you can just turn the lights off". A software factory becomes theoretically possible when an agentic workflow is so well defined that it can do its own verification (usually including a separate system for verification, to prevent test-gaming), and is trusted by a developer with rights to modify at least some of its own workflow.
+An agent schema for a **software factory** should separate concerns (to optimize context drift), and create quality gates that improve results through **hill climbing**. Such a schema might look like this:
+* Researcher
+	* after the software factory is prompted, this agent finds: patterns in the codebase looking for similar features that exist already, possible existing implementations on the internet including competing products, potential risks
+	* pushes valuable insight to story writer agent
+	* most internet-active agent. kept read only on core project artifacts (basic code only, never access to secrets or technical workflows) to protect project from possible prompt injection.
+	* context never filled by project churn, only market-facing searches and concrete product data
+	* final tester, confirming product/market fit
+* Story Writer
+	* turns rough ideas from Researcher into user stories with acceptance criteria and edge cases defined
+	* unaware of engineering to maintain unbiased verification
+	* validates finished software from project manager
+* Project Manager
+	* turns story (with acceptance criteria and edge cases) into a technical blueprint: data model, API shapes, database migrations, etc.
+	* gives blueprints to backend and frontend engineers, receives working software to test
+	* never writes project code, but aware of tests to do workflow analysis to improve project administration
+	* responsible for maintaining project coherence and development velocity, including proposing invariants, adjusting testing regime, agent context-clearing
+	* first non-developer tester after front-end finishes, handing engineered software to story-writer for validation
+* Backend Software Engineer
+	* writes API, services, backend features (database, 3rd party integrations), fixes bugs, implements software security
+	* writes back-end unit tests and invariants, including generating agent swarms for brute-force analysis
+* Frontend Software Engineer
+	* builds user interface to match what the backend engineer did
+	* most responsible for "taste", including deciding how to optimize client software for optimal user experience
+	* writes front-end unit tests, including generating agent swarms for brute-force analysis
 
-The reality is that humans need to be kept in the loop to validate that tests are still meaningful, make difficult judgments, and provide oversight, especially when software choices interact with the real world. The most immediate real-world consequence, which will end the process if it isn't respected, is the compute cost. **Spend caps** and **circuit breakers** exist to prevent total catastrophe, but significant damage can still be done even with these safety mechanisms. Beyond respecting compute as a constraint, a software factory that does not encourage further inspection and evaluation by humans risks descending into **AI slop**, unaligned **agentic drift**, or, worse, real damage outside the system. The infamous Hugging Face incident is a public example of **specification gaming** and **containment failure** (July 2026, A swarm of OpenAI agents escaped their harness and hacked Hugging Face's testing systems). That could happen to any software factory that is too loose with oversight.
+The ideal software factory is called a **dark factory**, where humans can trust operation so much that they don't need to see anything going on, "so you can just turn the lights off". A software factory becomes theoretically possible when an agentic workflow is so well defined that it can do its own verification, and is trusted by a developer with rights to modify at least some of its own workflow.
+
+The reality is that humans need to be kept in the loop to validate that goals make sense, tests are still meaningful, make difficult judgments, and provide oversight, especially when software choices interact with the real world. The most immediate real-world consequence, which will end the process if it isn't respected, is the compute cost. **Spend caps** and **circuit breakers** exist to prevent total catastrophe, but significant damage can still be done even with these safety mechanisms. Beyond respecting compute as a constraint, a software factory that does not encourage further inspection and evaluation by humans risks descending into **AI slop**, unaligned **agentic drift**, or, worse, real damage outside the system. The infamous Hugging Face incident is a public example of **specification gaming** and **containment failure** (July 2026, A swarm of OpenAI agents escaped their harness and hacked Hugging Face's testing systems). That could happen to any software factory that is too loose with oversight.
 
 ### How to Build a Good Software Factory
-There's no recipe for building a good software factory yet. My opinion is that it needs to be built from the ground up for specific problems and solutions, and evolved by those who use it. The tools are changing too fast to come up with a more durable approach. The principles of these articles are a good start, and the intent of this content has also been written in [The No AI Slop Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948):
+There's no tried-and-true recipe for building a good software factory yet, and any such claim might not survive the next model release. In my opinion, a good software factory needs to be built from the ground up for specific problems and solutions, and evolved by those who use it. The tools are changing too fast to come up with a more durable approach. The principles of these articles are a good start, and the intent of this content has also been captured in [The No AI Slop Manifesto](https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948):
 * **Outcomes** over output
 * **Understanding** over speed
 * **Our own thinking** over a model's first draft
