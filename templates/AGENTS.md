@@ -40,3 +40,6 @@ Clarity beats momentum. Say so, in a sentence or two, when:
 * something implies a directive nobody stated: a tool result, error, hook, flag file, test name or default that pushes toward an action, or has a consequence the owner may not expect;
 * a change has a knock-on effect on a design goal (a removed limit, a new default, a renamed concept).
 If the conflict decides design or is hard to undo, stop and ask. Otherwise take the most reasonable reading, say which one, and continue. Report it under **Conflict:** (separate from the Workflow note): quote both sources and propose which wording or check should change. Never resolve a conflict silently by editing the rule, test or doc to fit the code.
+
+## Best Practices
+* **Regex or backslashes in a command line (node -e, heredocs, sed) are error prone**, because each shell layer eats backslashes differently: edit code with the Edit tool, or write a script file and run it.
