@@ -8,6 +8,7 @@
 * **Explicit non-goals:**
   * {{Non-goal 1 — prevents scope creep and speculative abstractions}}
   * {{Non-goal 2}}
+* **Product Taste:** {{2–3 crisp sentences guiding UX/design tradeoffs deterministic checks can't enforce}}
 
 ## 2. System Topology & Data Flow
 Describe the primary flow from entry point to output so a human (or fresh agent) can trace state mutations quickly during an Ownership Audit:
@@ -46,8 +47,12 @@ Every interface where code touches external state, networks, finances, credentia
 | `{{e.g., Database / File Storage}}` | Data loss or corruption | Migrations tested on copy; dry-run mode |
 | `{{e.g., Third-Party API / Auth}}` | Billing, rate limits, credential leakage | Least-privilege keys; timeouts; explicit mocks in CI |
 | `{{e.g., Hardware / Shell / MCP}}` | Physical or local-machine damage | Sandbox isolation; human approval gate |
+| `{{e.g., web fetches, third-party READMEs, issue text}}` | prompt-injection boundary | Isolate read/write privileges and sensitive information from agents doing research |
 
-## 6. Custom Harness & CLI Tooling
+## 6. Canonical Exemplars (copy these not legacy)
+LLM agents don't struggle with syntax, they struggle with style. Name a few code files to imitate, otherwise the LLM may faithfully reproduce your worst legacy patterns. If the owner has not yet identified these exemplars, ask them to do so, and update this section with the file names.
+
+## 7. Custom Harness & CLI Tooling
 Prefer lightweight, self-documenting CLIs in `tools/` over prose instructions or bloated protocol integrations. Run `<tool> --help` for full flags:
 
 | Tool | Purpose | Token / Workflow Benefit |
@@ -56,13 +61,15 @@ Prefer lightweight, self-documenting CLIs in `tools/` over prose instructions or
 | `tools/{{query.*}}` | Domain-specific search over large data files | Avoids loading large files into the context window |
 | `tools/{{qa-cli.*}}` | Headless client / batch test runner | Enables repeatable automated QA & regression checks |
 
-## 7. Known Failure Modes & Pre-Mortem Notes
+> **Note:** Every script in `tools/` should emit both `--help` usage and next-step remediation hints on failure.
+
+## 8. Known Failure Modes & Pre-Mortem Notes
 Record critical assumptions and what happens when they break:
 * **Assumption:** {{e.g., Inputs fit in memory / network latency < 200ms}}
   * **Failure mode:** {{What breaks if violated}}
   * **Mitigation:** {{Timeout, streaming, circuit breaker, or explicit error}}
 
-## 8. Architecture Decision Records (ADRs)
+## 9. Architecture Decision Records (ADRs)
 Short, dated entries explaining *why* a choice was made and *what was rejected*—so neither humans nor agents accidentally undo deliberate tradeoffs later.
 
 ### ADR-001: {{Short Decision Title}} ({{YYYY-MM-DD}})
