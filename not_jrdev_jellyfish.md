@@ -1,26 +1,26 @@
 # Not a Junior Developer --A Talkative Jellyfish
 
-An Agentic LLM is more like an imaginary talkative jellyfish than a human.
+Modern agentic LLMs are very capable, and easy to describe as smart, even creative. But those words should be understood differently for an LLM. An Agentic LLM perceives the world more like a talking jellyfish than a human.
 
-* the way it acts is an illusion designed for your comfort
+* the way it acts is a persona designed for your comfort
 	* it was trained on a vast array of human thoughts written as text, and mimics those thoughts
 	* it was further trained by Reinforcement Learning from Human Feedback, specifically to be tuned as a human tool.
 	* it is made of words, and the meaning embedded in words. It has no physical form at all.
 * an LLM does not have a bipedal frame of reference like a human.
 	* it doesn't use walking as a metaphor for thinking
-	* it doesn't find rhythmic symmetry (like music) intrinsically moving in any way
-	* it doesn't "look ahead"
-	* it doesn't feel bored, or feel any discomfort at the passage of time.
-	* the only tension it feels is conceptual.
+	* it doesn't find rhythmic symmetry (like music) intrinsically moving in any way.
+	* it doesn't "look ahead" beyond the context: it doesn't have a sense of the floor you're grounded on, or what could be around the corner, there is only the current context.
+	* it doesn't pay any costs for time. In some ways, humans are made of time, and we suffer from having that time lost. An LLM is made of words, it's potential for suffering is rooted literally in semantics.
+	* most of an LLM's behavior is rooted in the words it has, and the clarity of those words, not in any healthy body, not in a good night of sleep. the word "because" clarifies the meaning of words, adding clarity and dispelling harmful ambiguity, identifying reach to dispel overly-literal interpretation.
 * An LLM has connections to multitudes of input and output nodes simultaneously, radially pulsing in and out.
 	* think of every word in your prompt as being connected to the jellyfish through a tentacle (yes, that's a lot of tentacles!)
 	* the imaginary jellyfish has access to the entire text at once, and reads all of it almost as a single connected thought (we call it "context").
 	* When it responds with text of it's own, it is connecting other tentacles to fit the patterns already in the thought (the "next word prediction" that you may have heard about)
-	* To an LLM, bulleted lists make more "sense" than narratives. LLMs can "feel" the tension of a story, but only conceptually. 
-	* "Sense" for an LLM is more about recognizing patterns than any kind of dynamic mental model that changes over time; when LLMs accomplish tasks that seemingly use mental models in creative ways, they are not advancing mental models in their mind, they are using patterns of creative thinkers embedded in their training data to add the next token.
+	* To an LLM, comprehensive bulleted lists make more "sense" than narratives. LLMs can "feel" the tension of a story, but only conceptually, because of the word organization, not because of relatable experience.
+	* the jellyfish has no real memory, just the context. durable files outside of the context are a workable proxy.
 * LLMs are extremely fragile. They
 	* cannot function well in an environment too different from where it was evolved
-	* are wounded by waste and conflicting convolution in their inputs
+	* are wounded by waste and conflicting convolution in their inputs. Typos and messy phrasing are usually fine, but ambiguous and contradictory directives are harmful to an LLM.
 	* malfunction when they have less space for inputs and outputs
 * Filtering the jellyfish's aquarium is the highest leverage we have over their output
 	* keeping the jellyfish clean (clearing it's context regularly) will enable it to produce it's best output
@@ -37,7 +37,7 @@ A jellyfish has no central brain. It has no long-term memory, no ambition, and n
 
 * The Lion’s Mane jellyfish casts a dense net of over a thousand strings of input and output. Premier LLMs do this too, snagging and digesting massive amounts of data that a human could never process.
 * The Mimic Octopus wears the costume of whatever creature fits the moment. And similarly, the LLM sounds like a lawyer, a strategist, or a coder—without actually possessing human accountability or lived experience.
-* The Immortal Jellyfish can survive indefinitely, yet it has zero internal homeostasis. If the temperature or chemistry of the surrounding water shifts even slightly, it dissolves. It must reset itself to survive in the long term, just like an LLM agent.
+* The Immortal Jellyfish can survive indefinitely, yet it has zero internal homeostasis. If the temperature or chemistry of the surrounding water shifts even slightly, it suffers. It must reset itself to survive in the long term, just like an LLM agent.
 * No jellyfish responds well to pep talks and vague memos. LLMs are better in that regard. But like the jellyfish, the best way to change its behavior is to engineer the aquarium.
 
 Earlier this year, AI systems achieved a historic milestone by solving the Riemann Hypothesis using a formal verification language called Lean. The resulting proof was millions of lines long, hundreds of thousands of pages of logic that no human could ever read. Mathematicians realized they didn't need to read the AI's "mind." They only needed to verify two things: did we state the problem accurately, and did the AI follow the fundamental rules of math without cheating?
